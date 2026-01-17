@@ -1,0 +1,13 @@
+# If this file is missing or credentials are empty, email sending is disabled.
+# Copy this file to: email.properties
+# Then set mail.enabled=true and fill mail.user / mail.appPassword.
+
+# Enable/disable email notifications (recommended: keep false for reviewers).
+mail.enabled=true
+
+# Gmail address used to send system emails.
+mail.user=your.project.email@gmail.com
+
+# Gmail 16-char App Password (NOT your normal Gmail password).
+# Create in Google Account -> Security -> App passwords.
+mail.appPassword=YOUR_16_CHAR_APP_PASSWORD

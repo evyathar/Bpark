@@ -1,0 +1,32 @@
+# ===== Java / Maven =====
+**/target/
+*.class
+*.log
+hs_err_pid*
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDEs =====
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# ===== Packaged artifacts (usually not committed in Maven repos) =====
+*.jar
+*.war
+*.ear
+
+# ===== Local secrets / config (commit *.example instead) =====
+server-bpark/src/main/resources/db.properties
+server-bpark/src/main/resources/email.properties
